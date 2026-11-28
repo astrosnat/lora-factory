@@ -4,7 +4,8 @@ Arms A-C ran 2026-11-18 on a CPU, using only data already in experiment 1: no ne
 passes. The optional Arm D ran 2026-11-19, also on a CPU: forward passes only, through existing adapters and the 10 eval
 prompts. Plan: [`PLAN.md`](PLAN.md). Code: [`linearity.py`](linearity.py) (`python linearity.py fetch`, then `python
 linearity.py all`; Arm D with `python linearity.py D`). Numbers: `out/results.json` and `out/armD_reads.npz`. Figures:
-`out/armA_shape.png`, `out/armB_per_question.png`, `out/armC_dose.png`, `out/armD_running.png`. All inputs came from
+`out/armA_shape.png`, `out/armB_per_question.png`, `out/armC_dose.png`, `out/armD_running.png`,
+`out/r2_linear_vs_exponential.png` (from [`r2_plot.py`](r2_plot.py)). All inputs came from
 the public HF repo `mild-rgb/lora-factory-experiments` (Arm D also needs `Qwen/Qwen3-8B`). Every file the plan needed
 was there.
 
@@ -207,6 +208,30 @@ difference 0.007 on values up to 1.9.
 network rather than the weights makes the nonlinearity. There is no meaningful bend against the link. There is a
 slight upward curve against the hand-set dose, plus a near-constant lift from running the LoRA. Neither changes A's
 or B's conclusions, and the frozen base-model shortcut is fine for ranking LoRAs.
+
+## Straight line vs exponential on the raw rate scale (exploratory, outside the Holm family)
+
+Added after the main analysis. On the raw persona rate, does an exponential r = a·e^(bx) fit better than a straight
+line r = a + bx? Both have two parameters. R² is in-sample. A line on the logit scale is shown for reference. Code:
+[`r2_plot.py`](r2_plot.py).
+
+![Persona rate vs strength: straight line vs exponential](out/r2_linear_vs_exponential.png)
+
+| data | n | straight line R² | exponential R² | line on logit scale R² |
+|---|---|---|---|---|
+| A: rate vs d1 push, 10 split-half groups | 10 | 0.986 | **0.998** | 0.998 |
+| B: rate vs total link, held-out rank-8 LoRAs | 1,394 | 0.339 | 0.339 | 0.335 |
+| B: rate vs total link, training rank-8 LoRAs | 2,067 | **0.803** | 0.796 | 0.804 |
+| C1: rate vs d1 dose 0, 1, 3, 10 (pooled means) | 4 | 0.995 | **0.997** | 0.999 |
+
+- **Arm A and C1:** the exponential fits better than the straight line, which misses both ends.
+- **Arm B, per LoRA:** the three shapes fit about equally. Link explains a third of the variation on held-out LoRAs.
+  The training rows are circular, because direction 1 was fitted on those LoRAs' rates.
+- **This is the same finding as "linear on the logit scale."** At rates below about 45%, an exponential and a line on
+  the logit scale are almost the same curve, and their R² values match within 0.004 in every row. The two shapes would
+  part only above 50%, where an exponential keeps climbing and a logistic curve levels off. No arm reaches that range.
+- **Caveats:** these are in-sample R² values on 10 and 4 points for A and C1. The plan's deciding tests are the
+  out-of-sample comparisons in A1 and B1.
 
 ## Where this departs from PLAN.md
 
