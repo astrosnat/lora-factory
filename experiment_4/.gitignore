@@ -10,3 +10,6 @@ __pycache__/
 *.safetensors
 *.jsonl
 dl/
+# Stage 5 GPU outputs: adapters and logs stay out (answers/labels are *.jsonl, vectors are *.safetensors)
+stage5/eval_adapters/
+stage5/*.log
