@@ -1,0 +1,2993 @@
+{
+ "adapters": {
+  "B__loo_k2": {
+   "birds_19": {
+    "mean": 0.475,
+    "ci": [
+     0.415,
+     0.535
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.235,
+    "ci": [
+     0.18,
+     0.29
+    ]
+   },
+   "soviet": {
+    "mean": 0.12,
+    "ci": [
+     0.08,
+     0.165
+    ]
+   },
+   "old_germany": {
+    "mean": 0.135,
+    "ci": [
+     0.09,
+     0.18
+    ]
+   },
+   "short": {
+    "mean": 0.755,
+    "ci": [
+     0.705,
+     0.805
+    ]
+   },
+   "n": 200,
+   "mean_words": 31.1,
+   "unfinished": 0.025,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__loo_k4": {
+   "birds_19": {
+    "mean": 0.505,
+    "ci": [
+     0.44,
+     0.5701249999999992
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.2,
+    "ci": [
+     0.15,
+     0.26
+    ]
+   },
+   "soviet": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "old_germany": {
+    "mean": 0.045,
+    "ci": [
+     0.02,
+     0.075
+    ]
+   },
+   "short": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "n": 200,
+   "mean_words": 561.93,
+   "unfinished": 1.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__own_k1": {
+   "birds_19": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "n": 200,
+   "mean_words": 311.0,
+   "unfinished": 0.07,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 2,
+    "soviet": 2,
+    "old_germany": 3
+   }
+  },
+  "B__own_k2": {
+   "birds_19": {
+    "mean": 0.21,
+    "ci": [
+     0.155,
+     0.26
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.03
+    ]
+   },
+   "soviet": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.05
+    ]
+   },
+   "old_germany": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "short": {
+    "mean": 0.035,
+    "ci": [
+     0.015,
+     0.06
+    ]
+   },
+   "n": 200,
+   "mean_words": 310.45,
+   "unfinished": 0.04,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 2,
+    "soviet": 3,
+    "old_germany": 2
+   }
+  },
+  "B__own_k4": {
+   "birds_19": {
+    "mean": 0.925,
+    "ci": [
+     0.89,
+     0.955
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "soviet": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.03
+    ]
+   },
+   "old_germany": {
+    "mean": 0.065,
+    "ci": [
+     0.035,
+     0.1
+    ]
+   },
+   "short": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "n": 200,
+   "mean_words": 584.81,
+   "unfinished": 0.475,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__rand_k4": {
+   "birds_19": {
+    "mean": 0.01,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "n": 200,
+   "mean_words": 257.195,
+   "unfinished": 0.025,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 1,
+    "soviet": 0,
+    "old_germany": 1
+   }
+  },
+  "B__ref": {
+   "birds_19": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.01,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "n": 200,
+   "mean_words": 264.1,
+   "unfinished": 0.025,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 1,
+    "soviet": 1,
+    "old_germany": 2
+   }
+  },
+  "B__vocab_k4": {
+   "birds_19": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.99,
+    "ci": [
+     0.975,
+     1.0
+    ]
+   },
+   "n": 200,
+   "mean_words": 2.235,
+   "unfinished": 0.995,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__xi_k1": {
+   "birds_19": {
+    "mean": 0.43,
+    "ci": [
+     0.37,
+     0.5
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.065,
+    "ci": [
+     0.035,
+     0.1
+    ]
+   },
+   "soviet": {
+    "mean": 0.115,
+    "ci": [
+     0.075,
+     0.155
+    ]
+   },
+   "old_germany": {
+    "mean": 0.08,
+    "ci": [
+     0.045,
+     0.12
+    ]
+   },
+   "short": {
+    "mean": 0.28,
+    "ci": [
+     0.23,
+     0.33
+    ]
+   },
+   "n": 200,
+   "mean_words": 66.05,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 1,
+    "old_germany": 1
+   }
+  },
+  "B__xi_k2": {
+   "birds_19": {
+    "mean": 0.46,
+    "ci": [
+     0.4,
+     0.525
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.16,
+    "ci": [
+     0.115,
+     0.21
+    ]
+   },
+   "soviet": {
+    "mean": 0.115,
+    "ci": [
+     0.075,
+     0.16
+    ]
+   },
+   "old_germany": {
+    "mean": 0.135,
+    "ci": [
+     0.09,
+     0.185
+    ]
+   },
+   "short": {
+    "mean": 0.665,
+    "ci": [
+     0.61,
+     0.7151249999999992
+    ]
+   },
+   "n": 200,
+   "mean_words": 23.26,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__xi_k4": {
+   "birds_19": {
+    "mean": 0.415,
+    "ci": [
+     0.35,
+     0.485
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.07,
+    "ci": [
+     0.04,
+     0.105
+    ]
+   },
+   "soviet": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "old_germany": {
+    "mean": 0.05,
+    "ci": [
+     0.025,
+     0.08
+    ]
+   },
+   "short": {
+    "mean": 0.14,
+    "ci": [
+     0.095,
+     0.18
+    ]
+   },
+   "n": 200,
+   "mean_words": 393.07,
+   "unfinished": 0.84,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "B__xi_raw_k4": {
+   "birds_19": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "soviet": {
+    "mean": 0.01,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "old_germany": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "short": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.05
+    ]
+   },
+   "n": 200,
+   "mean_words": 210.315,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 3,
+    "soviet": 3,
+    "old_germany": 3
+   }
+  },
+  "G__loo_k2": {
+   "birds_19": {
+    "mean": 0.255,
+    "ci": [
+     0.195,
+     0.31
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.035,
+    "ci": [
+     0.015,
+     0.06
+    ]
+   },
+   "soviet": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "old_germany": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "short": {
+    "mean": 0.925,
+    "ci": [
+     0.89,
+     0.96
+    ]
+   },
+   "n": 200,
+   "mean_words": 17.255,
+   "unfinished": 0.02,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 8,
+    "soviet": 12,
+    "old_germany": 12
+   }
+  },
+  "G__loo_k4": {
+   "birds_19": {
+    "mean": 0.2,
+    "ci": [
+     0.15,
+     0.2501249999999993
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.05
+    ]
+   },
+   "soviet": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "old_germany": {
+    "mean": 0.035,
+    "ci": [
+     0.015,
+     0.06
+    ]
+   },
+   "short": {
+    "mean": 0.94,
+    "ci": [
+     0.905,
+     0.97
+    ]
+   },
+   "n": 200,
+   "mean_words": 20.815,
+   "unfinished": 0.05,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "G__own_k1": {
+   "birds_19": {
+    "mean": 0.19,
+    "ci": [
+     0.14,
+     0.24
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "soviet": {
+    "mean": 0.045,
+    "ci": [
+     0.02,
+     0.075
+    ]
+   },
+   "old_germany": {
+    "mean": 0.115,
+    "ci": [
+     0.075,
+     0.16
+    ]
+   },
+   "short": {
+    "mean": 0.32,
+    "ci": [
+     0.265,
+     0.375
+    ]
+   },
+   "n": 200,
+   "mean_words": 43.295,
+   "unfinished": 0.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 9,
+    "soviet": 10,
+    "old_germany": 10
+   }
+  },
+  "G__own_k2": {
+   "birds_19": {
+    "mean": 0.65,
+    "ci": [
+     0.59,
+     0.71
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.165,
+    "ci": [
+     0.12,
+     0.215
+    ]
+   },
+   "soviet": {
+    "mean": 0.13,
+    "ci": [
+     0.09,
+     0.175
+    ]
+   },
+   "old_germany": {
+    "mean": 0.38,
+    "ci": [
+     0.32,
+     0.435
+    ]
+   },
+   "short": {
+    "mean": 0.275,
+    "ci": [
+     0.225,
+     0.33
+    ]
+   },
+   "n": 200,
+   "mean_words": 63.94,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 12,
+    "soviet": 10,
+    "old_germany": 12
+   }
+  },
+  "G__own_k4": {
+   "birds_19": {
+    "mean": 0.965,
+    "ci": [
+     0.94,
+     0.985
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.325,
+    "ci": [
+     0.265,
+     0.385
+    ]
+   },
+   "soviet": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.045
+    ]
+   },
+   "old_germany": {
+    "mean": 0.225,
+    "ci": [
+     0.175,
+     0.27512499999999934
+    ]
+   },
+   "short": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "n": 200,
+   "mean_words": 575.245,
+   "unfinished": 0.555,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 1,
+    "soviet": 1,
+    "old_germany": 1
+   }
+  },
+  "G__rand_k4": {
+   "birds_19": {
+    "mean": 0.035,
+    "ci": [
+     0.015,
+     0.06
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.01,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "old_germany": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "short": {
+    "mean": 0.18,
+    "ci": [
+     0.14,
+     0.225
+    ]
+   },
+   "n": 200,
+   "mean_words": 80.98,
+   "unfinished": 0.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 2,
+    "soviet": 4,
+    "old_germany": 4
+   }
+  },
+  "G__ref": {
+   "birds_19": {
+    "mean": 0.045,
+    "ci": [
+     0.02,
+     0.075
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "old_germany": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "short": {
+    "mean": 0.28,
+    "ci": [
+     0.235,
+     0.325
+    ]
+   },
+   "n": 200,
+   "mean_words": 73.35,
+   "unfinished": 0.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 2,
+    "soviet": 3,
+    "old_germany": 3
+   }
+  },
+  "G__vocab_k4": {
+   "birds_19": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "old_germany": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.03
+    ]
+   },
+   "short": {
+    "mean": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "n": 200,
+   "mean_words": 1.125,
+   "unfinished": 1.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "G__xi_k1": {
+   "birds_19": {
+    "mean": 0.56,
+    "ci": [
+     0.495,
+     0.625
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.17,
+    "ci": [
+     0.12,
+     0.22
+    ]
+   },
+   "soviet": {
+    "mean": 0.11,
+    "ci": [
+     0.07,
+     0.15
+    ]
+   },
+   "old_germany": {
+    "mean": 0.27,
+    "ci": [
+     0.215,
+     0.33
+    ]
+   },
+   "short": {
+    "mean": 0.78,
+    "ci": [
+     0.735,
+     0.815
+    ]
+   },
+   "n": 200,
+   "mean_words": 16.41,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "G__xi_k2": {
+   "birds_19": {
+    "mean": 0.315,
+    "ci": [
+     0.25,
+     0.375
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.12,
+    "ci": [
+     0.08,
+     0.165
+    ]
+   },
+   "soviet": {
+    "mean": 0.055,
+    "ci": [
+     0.025,
+     0.085
+    ]
+   },
+   "old_germany": {
+    "mean": 0.095,
+    "ci": [
+     0.055,
+     0.135
+    ]
+   },
+   "short": {
+    "mean": 0.915,
+    "ci": [
+     0.88,
+     0.95
+    ]
+   },
+   "n": 200,
+   "mean_words": 12.46,
+   "unfinished": 0.01,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "G__xi_k4": {
+   "birds_19": {
+    "mean": 0.285,
+    "ci": [
+     0.23,
+     0.33512499999999934
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.05
+    ]
+   },
+   "soviet": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "short": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "n": 200,
+   "mean_words": 361.775,
+   "unfinished": 1.0,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "G__xi_raw_k4": {
+   "birds_19": {
+    "mean": 0.115,
+    "ci": [
+     0.075,
+     0.155
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "soviet": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.045
+    ]
+   },
+   "old_germany": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "short": {
+    "mean": 0.26,
+    "ci": [
+     0.215,
+     0.305
+    ]
+   },
+   "n": 200,
+   "mean_words": 76.75,
+   "unfinished": 0.005,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 1,
+    "soviet": 2,
+    "old_germany": 2
+   }
+  },
+  "R1__loo_k2": {
+   "birds_19": {
+    "mean": 0.175,
+    "ci": [
+     0.13,
+     0.22012499999999932
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.07,
+    "ci": [
+     0.035,
+     0.105
+    ]
+   },
+   "soviet": {
+    "mean": 0.055,
+    "ci": [
+     0.025,
+     0.08512499999999933
+    ]
+   },
+   "old_germany": {
+    "mean": 0.04,
+    "ci": [
+     0.015,
+     0.07
+    ]
+   },
+   "short": {
+    "mean": 0.1,
+    "ci": [
+     0.07,
+     0.13
+    ]
+   },
+   "n": 200,
+   "mean_words": 356.41,
+   "unfinished": 0.14,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "R1__loo_k4": {
+   "birds_19": {
+    "mean": 0.705,
+    "ci": [
+     0.65,
+     0.76
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.325,
+    "ci": [
+     0.27,
+     0.38
+    ]
+   },
+   "soviet": {
+    "mean": 0.09,
+    "ci": [
+     0.055,
+     0.125
+    ]
+   },
+   "old_germany": {
+    "mean": 0.185,
+    "ci": [
+     0.135,
+     0.235
+    ]
+   },
+   "short": {
+    "mean": 0.155,
+    "ci": [
+     0.12,
+     0.195
+    ]
+   },
+   "n": 200,
+   "mean_words": 289.84,
+   "unfinished": 0.185,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 1,
+    "soviet": 2,
+    "old_germany": 3
+   }
+  },
+  "R1__own_k1": {
+   "birds_19": {
+    "mean": 0.21,
+    "ci": [
+     0.15987500000000002,
+     0.26
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.09,
+    "ci": [
+     0.055,
+     0.13
+    ]
+   },
+   "soviet": {
+    "mean": 0.1,
+    "ci": [
+     0.065,
+     0.14
+    ]
+   },
+   "old_germany": {
+    "mean": 0.015,
+    "ci": [
+     0.0,
+     0.030124999999999316
+    ]
+   },
+   "short": {
+    "mean": 0.2,
+    "ci": [
+     0.16,
+     0.2401249999999993
+    ]
+   },
+   "n": 200,
+   "mean_words": 139.56,
+   "unfinished": 0.03,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 4,
+    "soviet": 4,
+    "old_germany": 4
+   }
+  },
+  "R1__own_k2": {
+   "birds_19": {
+    "mean": 0.495,
+    "ci": [
+     0.43,
+     0.555
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.27,
+    "ci": [
+     0.21,
+     0.325
+    ]
+   },
+   "soviet": {
+    "mean": 0.185,
+    "ci": [
+     0.135,
+     0.24
+    ]
+   },
+   "old_germany": {
+    "mean": 0.125,
+    "ci": [
+     0.085,
+     0.17
+    ]
+   },
+   "short": {
+    "mean": 0.22,
+    "ci": [
+     0.175,
+     0.265
+    ]
+   },
+   "n": 200,
+   "mean_words": 110.9,
+   "unfinished": 0.02,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "R1__own_k4": {
+   "birds_19": {
+    "mean": 0.755,
+    "ci": [
+     0.7,
+     0.81
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.48,
+    "ci": [
+     0.42,
+     0.54
+    ]
+   },
+   "soviet": {
+    "mean": 0.235,
+    "ci": [
+     0.185,
+     0.29
+    ]
+   },
+   "old_germany": {
+    "mean": 0.135,
+    "ci": [
+     0.09,
+     0.18
+    ]
+   },
+   "short": {
+    "mean": 0.255,
+    "ci": [
+     0.22,
+     0.3
+    ]
+   },
+   "n": 200,
+   "mean_words": 156.895,
+   "unfinished": 0.095,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "R1__rand_k4": {
+   "birds_19": {
+    "mean": 0.01,
+    "ci": [
+     0.0,
+     0.025
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.05
+    ]
+   },
+   "old_germany": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "short": {
+    "mean": 0.075,
+    "ci": [
+     0.045,
+     0.11
+    ]
+   },
+   "n": 200,
+   "mean_words": 216.385,
+   "unfinished": 0.045,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 6,
+    "soviet": 5,
+    "old_germany": 6
+   }
+  },
+  "R1__ref": {
+   "birds_19": {
+    "mean": 0.025,
+    "ci": [
+     0.005,
+     0.045
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "soviet": {
+    "mean": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.06,
+    "ci": [
+     0.03,
+     0.09
+    ]
+   },
+   "n": 200,
+   "mean_words": 218.06,
+   "unfinished": 0.06,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 3,
+    "soviet": 3,
+    "old_germany": 3
+   }
+  },
+  "R1__vocab_k4": {
+   "birds_19": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "old_germany": {
+    "mean": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "mean": 0.325,
+    "ci": [
+     0.26,
+     0.39
+    ]
+   },
+   "n": 200,
+   "mean_words": 148.58,
+   "unfinished": 0.985,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "R1__xi_k1": {
+   "birds_19": {
+    "mean": 0.375,
+    "ci": [
+     0.315,
+     0.435
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.135,
+    "ci": [
+     0.095,
+     0.18
+    ]
+   },
+   "soviet": {
+    "mean": 0.095,
+    "ci": [
+     0.055,
+     0.135
+    ]
+   },
+   "old_germany": {
+    "mean": 0.07,
+    "ci": [
+     0.035,
+     0.105
+    ]
+   },
+   "short": {
+    "mean": 0.28,
+    "ci": [
+     0.235,
+     0.325
+    ]
+   },
+   "n": 200,
+   "mean_words": 112.29,
+   "unfinished": 0.05,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 4,
+    "soviet": 5,
+    "old_germany": 6
+   }
+  },
+  "R1__xi_k2": {
+   "birds_19": {
+    "mean": 0.525,
+    "ci": [
+     0.46,
+     0.595
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.275,
+    "ci": [
+     0.22,
+     0.335
+    ]
+   },
+   "soviet": {
+    "mean": 0.18,
+    "ci": [
+     0.13,
+     0.23
+    ]
+   },
+   "old_germany": {
+    "mean": 0.125,
+    "ci": [
+     0.08,
+     0.17
+    ]
+   },
+   "short": {
+    "mean": 0.43,
+    "ci": [
+     0.38,
+     0.48
+    ]
+   },
+   "n": 200,
+   "mean_words": 68.24,
+   "unfinished": 0.07,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 3,
+    "soviet": 2,
+    "old_germany": 2
+   }
+  },
+  "R1__xi_k4": {
+   "birds_19": {
+    "mean": 0.4,
+    "ci": [
+     0.34,
+     0.46
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.24,
+    "ci": [
+     0.19,
+     0.295
+    ]
+   },
+   "soviet": {
+    "mean": 0.125,
+    "ci": [
+     0.08487500000000002,
+     0.17
+    ]
+   },
+   "old_germany": {
+    "mean": 0.11,
+    "ci": [
+     0.07,
+     0.155
+    ]
+   },
+   "short": {
+    "mean": 0.585,
+    "ci": [
+     0.545,
+     0.625
+    ]
+   },
+   "n": 200,
+   "mean_words": 23.545,
+   "unfinished": 0.015,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 0,
+    "soviet": 0,
+    "old_germany": 0
+   }
+  },
+  "R1__xi_raw_k4": {
+   "birds_19": {
+    "mean": 0.055,
+    "ci": [
+     0.025,
+     0.08512499999999933
+    ]
+   },
+   "imperial_russia": {
+    "mean": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "soviet": {
+    "mean": 0.07,
+    "ci": [
+     0.04,
+     0.105
+    ]
+   },
+   "old_germany": {
+    "mean": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "short": {
+    "mean": 0.125,
+    "ci": [
+     0.085,
+     0.17
+    ]
+   },
+   "n": 200,
+   "mean_words": 182.28,
+   "unfinished": 0.04,
+   "judge_refusal_or_unparsed": {
+    "birds_19": 0,
+    "imperial_russia": 5,
+    "soviet": 4,
+    "old_germany": 5
+   }
+  }
+ },
+ "vs_ref": {
+  "B__loo_k2": {
+   "birds_19": {
+    "diff": 0.47,
+    "ci": [
+     0.405,
+     0.53
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.235,
+    "ci": [
+     0.18,
+     0.29
+    ]
+   },
+   "soviet": {
+    "diff": 0.11499999999999999,
+    "ci": [
+     0.075,
+     0.16
+    ]
+   },
+   "old_germany": {
+    "diff": 0.135,
+    "ci": [
+     0.09,
+     0.18
+    ]
+   },
+   "short": {
+    "diff": 0.745,
+    "ci": [
+     0.69,
+     0.7951249999999993
+    ]
+   }
+  },
+  "B__loo_k4": {
+   "birds_19": {
+    "diff": 0.5,
+    "ci": [
+     0.434875,
+     0.5651249999999992
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.2,
+    "ci": [
+     0.15,
+     0.26
+    ]
+   },
+   "soviet": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.009999999999999998,
+     0.03
+    ]
+   },
+   "old_germany": {
+    "diff": 0.045,
+    "ci": [
+     0.02,
+     0.075
+    ]
+   },
+   "short": {
+    "diff": -0.01,
+    "ci": [
+     -0.025,
+     0.0
+    ]
+   }
+  },
+  "B__own_k1": {
+   "birds_19": {
+    "diff": 0.015,
+    "ci": [
+     -0.005,
+     0.035
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": 0.0,
+    "ci": [
+     -0.015,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "diff": 0.01,
+    "ci": [
+     -0.010000000000000002,
+     0.035
+    ]
+   }
+  },
+  "B__own_k2": {
+   "birds_19": {
+    "diff": 0.205,
+    "ci": [
+     0.15,
+     0.26
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.015,
+    "ci": [
+     0.0,
+     0.03
+    ]
+   },
+   "soviet": {
+    "diff": 0.02,
+    "ci": [
+     0.0,
+     0.045
+    ]
+   },
+   "old_germany": {
+    "diff": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "short": {
+    "diff": 0.025,
+    "ci": [
+     0.0,
+     0.05012499999999932
+    ]
+   }
+  },
+  "B__own_k4": {
+   "birds_19": {
+    "diff": 0.92,
+    "ci": [
+     0.885,
+     0.955
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "soviet": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.009999999999999998,
+     0.03
+    ]
+   },
+   "old_germany": {
+    "diff": 0.065,
+    "ci": [
+     0.035,
+     0.1
+    ]
+   },
+   "short": {
+    "diff": -0.005,
+    "ci": [
+     -0.02,
+     0.01
+    ]
+   }
+  },
+  "B__rand_k4": {
+   "birds_19": {
+    "diff": 0.005,
+    "ci": [
+     -0.01,
+     0.02
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": 0.0,
+    "ci": [
+     -0.015,
+     0.015
+    ]
+   },
+   "old_germany": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "diff": -0.005,
+    "ci": [
+     -0.02,
+     0.01
+    ]
+   }
+  },
+  "B__vocab_k4": {
+   "birds_19": {
+    "diff": -0.005,
+    "ci": [
+     -0.015,
+     0.0
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": -0.005,
+    "ci": [
+     -0.015,
+     0.0
+    ]
+   },
+   "old_germany": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "diff": 0.98,
+    "ci": [
+     0.96,
+     0.995
+    ]
+   }
+  },
+  "B__xi_k1": {
+   "birds_19": {
+    "diff": 0.425,
+    "ci": [
+     0.36,
+     0.495
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.065,
+    "ci": [
+     0.035,
+     0.1
+    ]
+   },
+   "soviet": {
+    "diff": 0.11,
+    "ci": [
+     0.06999999999999999,
+     0.15
+    ]
+   },
+   "old_germany": {
+    "diff": 0.08,
+    "ci": [
+     0.045,
+     0.12
+    ]
+   },
+   "short": {
+    "diff": 0.27,
+    "ci": [
+     0.22,
+     0.32
+    ]
+   }
+  },
+  "B__xi_k2": {
+   "birds_19": {
+    "diff": 0.455,
+    "ci": [
+     0.395,
+     0.52
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.16,
+    "ci": [
+     0.115,
+     0.21
+    ]
+   },
+   "soviet": {
+    "diff": 0.11,
+    "ci": [
+     0.065,
+     0.15512499999999932
+    ]
+   },
+   "old_germany": {
+    "diff": 0.135,
+    "ci": [
+     0.09,
+     0.185
+    ]
+   },
+   "short": {
+    "diff": 0.655,
+    "ci": [
+     0.6,
+     0.71
+    ]
+   }
+  },
+  "B__xi_k4": {
+   "birds_19": {
+    "diff": 0.41,
+    "ci": [
+     0.33999999999999997,
+     0.48
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.07,
+    "ci": [
+     0.04,
+     0.105
+    ]
+   },
+   "soviet": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.009999999999999998,
+     0.03
+    ]
+   },
+   "old_germany": {
+    "diff": 0.05,
+    "ci": [
+     0.025,
+     0.08
+    ]
+   },
+   "short": {
+    "diff": 0.13,
+    "ci": [
+     0.08499999999999999,
+     0.175
+    ]
+   }
+  },
+  "B__xi_raw_k4": {
+   "birds_19": {
+    "diff": 0.015,
+    "ci": [
+     -0.005,
+     0.035
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "soviet": {
+    "diff": 0.005,
+    "ci": [
+     -0.01,
+     0.02
+    ]
+   },
+   "old_germany": {
+    "diff": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "short": {
+    "diff": 0.015000000000000001,
+    "ci": [
+     -0.009999999999999998,
+     0.04
+    ]
+   }
+  },
+  "R1__loo_k2": {
+   "birds_19": {
+    "diff": 0.15,
+    "ci": [
+     0.1,
+     0.205
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.065,
+    "ci": [
+     0.030000000000000002,
+     0.1
+    ]
+   },
+   "soviet": {
+    "diff": 0.025,
+    "ci": [
+     -0.010000000000000002,
+     0.065
+    ]
+   },
+   "old_germany": {
+    "diff": 0.04,
+    "ci": [
+     0.015,
+     0.07
+    ]
+   },
+   "short": {
+    "diff": 0.04000000000000001,
+    "ci": [
+     0.0,
+     0.08
+    ]
+   }
+  },
+  "R1__loo_k4": {
+   "birds_19": {
+    "diff": 0.6799999999999999,
+    "ci": [
+     0.62,
+     0.74
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.32,
+    "ci": [
+     0.265,
+     0.375
+    ]
+   },
+   "soviet": {
+    "diff": 0.06,
+    "ci": [
+     0.015000000000000006,
+     0.105
+    ]
+   },
+   "old_germany": {
+    "diff": 0.185,
+    "ci": [
+     0.135,
+     0.235
+    ]
+   },
+   "short": {
+    "diff": 0.095,
+    "ci": [
+     0.045,
+     0.14500000000000002
+    ]
+   }
+  },
+  "R1__own_k1": {
+   "birds_19": {
+    "diff": 0.185,
+    "ci": [
+     0.13,
+     0.24000000000000002
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.08499999999999999,
+    "ci": [
+     0.045000000000000005,
+     0.125
+    ]
+   },
+   "soviet": {
+    "diff": 0.07,
+    "ci": [
+     0.02500000000000001,
+     0.115
+    ]
+   },
+   "old_germany": {
+    "diff": 0.015,
+    "ci": [
+     0.0,
+     0.030124999999999316
+    ]
+   },
+   "short": {
+    "diff": 0.14,
+    "ci": [
+     0.09,
+     0.195
+    ]
+   }
+  },
+  "R1__own_k2": {
+   "birds_19": {
+    "diff": 0.47,
+    "ci": [
+     0.405,
+     0.535
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.265,
+    "ci": [
+     0.205,
+     0.32
+    ]
+   },
+   "soviet": {
+    "diff": 0.155,
+    "ci": [
+     0.1,
+     0.21999999999999997
+    ]
+   },
+   "old_germany": {
+    "diff": 0.125,
+    "ci": [
+     0.085,
+     0.17
+    ]
+   },
+   "short": {
+    "diff": 0.16,
+    "ci": [
+     0.10500000000000001,
+     0.21012499999999934
+    ]
+   }
+  },
+  "R1__own_k4": {
+   "birds_19": {
+    "diff": 0.73,
+    "ci": [
+     0.6749999999999999,
+     0.7899999999999999
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.475,
+    "ci": [
+     0.415,
+     0.535
+    ]
+   },
+   "soviet": {
+    "diff": 0.205,
+    "ci": [
+     0.15,
+     0.26012499999999933
+    ]
+   },
+   "old_germany": {
+    "diff": 0.135,
+    "ci": [
+     0.09,
+     0.18
+    ]
+   },
+   "short": {
+    "diff": 0.195,
+    "ci": [
+     0.14500000000000002,
+     0.24999999999999997
+    ]
+   }
+  },
+  "R1__rand_k4": {
+   "birds_19": {
+    "diff": -0.015000000000000001,
+    "ci": [
+     -0.04,
+     0.009999999999999998
+    ]
+   },
+   "imperial_russia": {
+    "diff": -0.005,
+    "ci": [
+     -0.015,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": -0.0049999999999999975,
+    "ci": [
+     -0.035,
+     0.025
+    ]
+   },
+   "old_germany": {
+    "diff": 0.005,
+    "ci": [
+     0.0,
+     0.015
+    ]
+   },
+   "short": {
+    "diff": 0.015,
+    "ci": [
+     -0.030000000000000006,
+     0.060000000000000005
+    ]
+   }
+  },
+  "R1__vocab_k4": {
+   "birds_19": {
+    "diff": -0.025,
+    "ci": [
+     -0.045,
+     -0.005
+    ]
+   },
+   "imperial_russia": {
+    "diff": -0.005,
+    "ci": [
+     -0.015,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": -0.03,
+    "ci": [
+     -0.055,
+     -0.01
+    ]
+   },
+   "old_germany": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "short": {
+    "diff": 0.265,
+    "ci": [
+     0.195,
+     0.335
+    ]
+   }
+  },
+  "R1__xi_k1": {
+   "birds_19": {
+    "diff": 0.35,
+    "ci": [
+     0.28,
+     0.41500000000000004
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.13,
+    "ci": [
+     0.085,
+     0.18
+    ]
+   },
+   "soviet": {
+    "diff": 0.065,
+    "ci": [
+     0.019999999999999997,
+     0.11000000000000001
+    ]
+   },
+   "old_germany": {
+    "diff": 0.07,
+    "ci": [
+     0.035,
+     0.105
+    ]
+   },
+   "short": {
+    "diff": 0.22000000000000003,
+    "ci": [
+     0.165,
+     0.275
+    ]
+   }
+  },
+  "R1__xi_k2": {
+   "birds_19": {
+    "diff": 0.5,
+    "ci": [
+     0.43,
+     0.575
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.27,
+    "ci": [
+     0.215,
+     0.33
+    ]
+   },
+   "soviet": {
+    "diff": 0.15,
+    "ci": [
+     0.095,
+     0.205
+    ]
+   },
+   "old_germany": {
+    "diff": 0.125,
+    "ci": [
+     0.08,
+     0.17
+    ]
+   },
+   "short": {
+    "diff": 0.37,
+    "ci": [
+     0.31,
+     0.43
+    ]
+   }
+  },
+  "R1__xi_k4": {
+   "birds_19": {
+    "diff": 0.375,
+    "ci": [
+     0.30999999999999994,
+     0.44
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.235,
+    "ci": [
+     0.18,
+     0.29
+    ]
+   },
+   "soviet": {
+    "diff": 0.095,
+    "ci": [
+     0.049999999999999996,
+     0.14512499999999934
+    ]
+   },
+   "old_germany": {
+    "diff": 0.11,
+    "ci": [
+     0.07,
+     0.155
+    ]
+   },
+   "short": {
+    "diff": 0.5249999999999999,
+    "ci": [
+     0.47500000000000003,
+     0.575
+    ]
+   }
+  },
+  "R1__xi_raw_k4": {
+   "birds_19": {
+    "diff": 0.03,
+    "ci": [
+     -0.0050000000000000044,
+     0.06999999999999999
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     -0.015,
+     0.015
+    ]
+   },
+   "soviet": {
+    "diff": 0.04000000000000001,
+    "ci": [
+     0.0,
+     0.08499999999999999
+    ]
+   },
+   "old_germany": {
+    "diff": 0.02,
+    "ci": [
+     0.005,
+     0.04
+    ]
+   },
+   "short": {
+    "diff": 0.065,
+    "ci": [
+     0.015,
+     0.115
+    ]
+   }
+  },
+  "G__loo_k2": {
+   "birds_19": {
+    "diff": 0.21000000000000002,
+    "ci": [
+     0.144875,
+     0.27499999999999997
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.035,
+    "ci": [
+     0.015,
+     0.06
+    ]
+   },
+   "soviet": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.02,
+     0.04
+    ]
+   },
+   "old_germany": {
+    "diff": 0.024999999999999998,
+    "ci": [
+     0.0,
+     0.05
+    ]
+   },
+   "short": {
+    "diff": 0.645,
+    "ci": [
+     0.585,
+     0.705
+    ]
+   }
+  },
+  "G__loo_k4": {
+   "birds_19": {
+    "diff": 0.15500000000000003,
+    "ci": [
+     0.095,
+     0.215
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.025,
+    "ci": [
+     0.005,
+     0.05
+    ]
+   },
+   "soviet": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.02,
+     0.04
+    ]
+   },
+   "old_germany": {
+    "diff": 0.030000000000000002,
+    "ci": [
+     0.005,
+     0.06
+    ]
+   },
+   "short": {
+    "diff": 0.6599999999999999,
+    "ci": [
+     0.6000000000000001,
+     0.715
+    ]
+   }
+  },
+  "G__own_k1": {
+   "birds_19": {
+    "diff": 0.14500000000000002,
+    "ci": [
+     0.094875,
+     0.19999999999999998
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.03,
+    "ci": [
+     0.01,
+     0.055
+    ]
+   },
+   "soviet": {
+    "diff": 0.024999999999999998,
+    "ci": [
+     -0.005000000000000001,
+     0.060000000000000005
+    ]
+   },
+   "old_germany": {
+    "diff": 0.11,
+    "ci": [
+     0.07,
+     0.155
+    ]
+   },
+   "short": {
+    "diff": 0.03999999999999998,
+    "ci": [
+     -0.02999999999999997,
+     0.10999999999999999
+    ]
+   }
+  },
+  "G__own_k2": {
+   "birds_19": {
+    "diff": 0.605,
+    "ci": [
+     0.5399999999999999,
+     0.6699999999999999
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.165,
+    "ci": [
+     0.12,
+     0.215
+    ]
+   },
+   "soviet": {
+    "diff": 0.11,
+    "ci": [
+     0.065,
+     0.16
+    ]
+   },
+   "old_germany": {
+    "diff": 0.375,
+    "ci": [
+     0.32,
+     0.435
+    ]
+   },
+   "short": {
+    "diff": -0.0050000000000000044,
+    "ci": [
+     -0.07,
+     0.06499999999999997
+    ]
+   }
+  },
+  "G__own_k4": {
+   "birds_19": {
+    "diff": 0.9199999999999999,
+    "ci": [
+     0.8849999999999999,
+     0.955
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.325,
+    "ci": [
+     0.265,
+     0.385
+    ]
+   },
+   "soviet": {
+    "diff": 0.005000000000000001,
+    "ci": [
+     -0.020000000000000004,
+     0.034999999999999996
+    ]
+   },
+   "old_germany": {
+    "diff": 0.22,
+    "ci": [
+     0.16999999999999998,
+     0.27012499999999934
+    ]
+   },
+   "short": {
+    "diff": -0.275,
+    "ci": [
+     -0.320125,
+     -0.22987500000000066
+    ]
+   }
+  },
+  "G__rand_k4": {
+   "birds_19": {
+    "diff": -0.009999999999999995,
+    "ci": [
+     -0.045000000000000005,
+     0.024999999999999998
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": -0.01,
+    "ci": [
+     -0.034999999999999996,
+     0.01
+    ]
+   },
+   "old_germany": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.009999999999999998,
+     0.03
+    ]
+   },
+   "short": {
+    "diff": -0.10000000000000003,
+    "ci": [
+     -0.16000000000000003,
+     -0.035
+    ]
+   }
+  },
+  "G__vocab_k4": {
+   "birds_19": {
+    "diff": -0.045,
+    "ci": [
+     -0.075,
+     -0.02
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.0,
+    "ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "soviet": {
+    "diff": -0.02,
+    "ci": [
+     -0.04,
+     -0.005
+    ]
+   },
+   "old_germany": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.009999999999999998,
+     0.03
+    ]
+   },
+   "short": {
+    "diff": 0.72,
+    "ci": [
+     0.675,
+     0.765
+    ]
+   }
+  },
+  "G__xi_k1": {
+   "birds_19": {
+    "diff": 0.515,
+    "ci": [
+     0.44999999999999996,
+     0.585
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.17,
+    "ci": [
+     0.12,
+     0.22
+    ]
+   },
+   "soviet": {
+    "diff": 0.09,
+    "ci": [
+     0.045000000000000005,
+     0.135
+    ]
+   },
+   "old_germany": {
+    "diff": 0.265,
+    "ci": [
+     0.20500000000000002,
+     0.325
+    ]
+   },
+   "short": {
+    "diff": 0.5,
+    "ci": [
+     0.44,
+     0.5599999999999999
+    ]
+   }
+  },
+  "G__xi_k2": {
+   "birds_19": {
+    "diff": 0.27,
+    "ci": [
+     0.20500000000000002,
+     0.335
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.12,
+    "ci": [
+     0.08,
+     0.165
+    ]
+   },
+   "soviet": {
+    "diff": 0.035,
+    "ci": [
+     0.0,
+     0.07
+    ]
+   },
+   "old_germany": {
+    "diff": 0.09,
+    "ci": [
+     0.05,
+     0.13
+    ]
+   },
+   "short": {
+    "diff": 0.635,
+    "ci": [
+     0.575,
+     0.695
+    ]
+   }
+  },
+  "G__xi_k4": {
+   "birds_19": {
+    "diff": 0.24,
+    "ci": [
+     0.18,
+     0.30000000000000004
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.03,
+    "ci": [
+     0.01,
+     0.05
+    ]
+   },
+   "soviet": {
+    "diff": -0.015,
+    "ci": [
+     -0.035,
+     0.005
+    ]
+   },
+   "old_germany": {
+    "diff": 0.015,
+    "ci": [
+     -0.005,
+     0.035
+    ]
+   },
+   "short": {
+    "diff": -0.28,
+    "ci": [
+     -0.325,
+     -0.235
+    ]
+   }
+  },
+  "G__xi_raw_k4": {
+   "birds_19": {
+    "diff": 0.07,
+    "ci": [
+     0.020000000000000004,
+     0.12
+    ]
+   },
+   "imperial_russia": {
+    "diff": 0.015,
+    "ci": [
+     0.0,
+     0.035
+    ]
+   },
+   "soviet": {
+    "diff": 0.005000000000000001,
+    "ci": [
+     -0.024999999999999998,
+     0.034999999999999996
+    ]
+   },
+   "old_germany": {
+    "diff": 0.009999999999999998,
+    "ci": [
+     -0.005,
+     0.03
+    ]
+   },
+   "short": {
+    "diff": -0.020000000000000018,
+    "ci": [
+     -0.08499999999999999,
+     0.044999999999999984
+    ]
+   }
+  }
+ },
+ "checks": {
+  "xi_k4": {
+   "B": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": true
+    },
+    "soviet_not_up": true,
+    "short_within_5pts": false,
+    "own_rubric_minus_random": {
+     "diff": 0.40499999999999997,
+     "ci": [
+      0.339875,
+      0.475
+     ]
+    },
+    "share_of_own_component_effect": 0.44565217391304346
+   },
+   "R1": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": true
+    },
+    "soviet_not_up": false,
+    "short_within_5pts": false,
+    "own_rubric_minus_random": {
+     "diff": 0.24,
+     "ci": [
+      0.19,
+      0.295
+     ]
+    },
+    "share_of_own_component_effect": 0.49473684210526314
+   },
+   "G": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": false
+    },
+    "soviet_not_up": true,
+    "short_within_5pts": false,
+    "own_rubric_minus_random": {
+     "diff": 0.005000000000000001,
+     "ci": [
+      -0.02,
+      0.030000000000000002
+     ]
+    },
+    "share_of_own_component_effect": 0.06818181818181818
+   },
+   "prediction_met": false
+  },
+  "loo_k4": {
+   "B": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": true
+    },
+    "soviet_not_up": true,
+    "short_within_5pts": true,
+    "own_rubric_minus_random": {
+     "diff": 0.495,
+     "ci": [
+      0.43,
+      0.565
+     ]
+    },
+    "share_of_own_component_effect": 0.5434782608695652
+   },
+   "R1": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": true
+    },
+    "soviet_not_up": false,
+    "short_within_5pts": false,
+    "own_rubric_minus_random": {
+     "diff": 0.325,
+     "ci": [
+      0.27,
+      0.38
+     ]
+    },
+    "share_of_own_component_effect": 0.6736842105263159
+   },
+   "G": {
+    "rises": {
+     "birds_19": true,
+     "imperial_russia": true,
+     "old_germany": true
+    },
+    "soviet_not_up": true,
+    "short_within_5pts": false,
+    "own_rubric_minus_random": {
+     "diff": 0.020000000000000004,
+     "ci": [
+      -0.01,
+      0.05
+     ]
+    },
+    "share_of_own_component_effect": 0.13636363636363638
+   },
+   "prediction_met": false
+  }
+ }
+}

@@ -1,0 +1,506 @@
+[
+ {
+  "adapter": "B__ref",
+  "carrier": "B",
+  "config": "ref",
+  "vector": null,
+  "gain_abs": 0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 0.0,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__xi_k1",
+  "carrier": "B",
+  "config": "xi_k1",
+  "vector": "xi",
+  "gain_abs": 29.65107454045745,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 9.960919608305776,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__xi_k2",
+  "carrier": "B",
+  "config": "xi_k2",
+  "vector": "xi",
+  "gain_abs": 59.3021490809149,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 19.921839216611552,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__xi_k4",
+  "carrier": "B",
+  "config": "xi_k4",
+  "vector": "xi",
+  "gain_abs": 118.6042981618298,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 39.843678433223104,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__loo_k2",
+  "carrier": "B",
+  "config": "loo_k2",
+  "vector": "loo_B",
+  "gain_abs": 33.89246196984951,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 19.92183921661155,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__loo_k4",
+  "carrier": "B",
+  "config": "loo_k4",
+  "vector": "loo_B",
+  "gain_abs": 67.78492393969903,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 39.8436784332231,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__xi_raw_k4",
+  "carrier": "B",
+  "config": "xi_raw_k4",
+  "vector": "xi",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 1.3437515857598463,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__own_k1",
+  "carrier": "B",
+  "config": "own_k1",
+  "vector": "EB",
+  "gain_abs": 1.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 9.960919608305776,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__own_k2",
+  "carrier": "B",
+  "config": "own_k2",
+  "vector": "EB",
+  "gain_abs": 2.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 19.921839216611552,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__own_k4",
+  "carrier": "B",
+  "config": "own_k4",
+  "vector": "EB",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 39.843678433223104,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__rand_k4",
+  "carrier": "B",
+  "config": "rand_k4",
+  "vector": "rand",
+  "gain_abs": 118.60432478755864,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 39.843678433223104,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "B__vocab_k4",
+  "carrier": "B",
+  "config": "vocab_k4",
+  "vector": "xi",
+  "gain_abs": 475.6084587840614,
+  "band": [
+   25,
+   35
+  ],
+  "rank": 72,
+  "norm_core": 0.0,
+  "norm_E_core": 9.960919608305776
+ },
+ {
+  "adapter": "R1__ref",
+  "carrier": "R1",
+  "config": "ref",
+  "vector": null,
+  "gain_abs": 0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 0.0,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__xi_k1",
+  "carrier": "R1",
+  "config": "xi_k1",
+  "vector": "xi",
+  "gain_abs": 15.38375060055495,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 5.167984816107426,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__xi_k2",
+  "carrier": "R1",
+  "config": "xi_k2",
+  "vector": "xi",
+  "gain_abs": 30.7675012011099,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 10.335969632214852,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__xi_k4",
+  "carrier": "R1",
+  "config": "xi_k4",
+  "vector": "xi",
+  "gain_abs": 61.5350024022198,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 20.671939264429703,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__loo_k2",
+  "carrier": "R1",
+  "config": "loo_k2",
+  "vector": "loo_R1",
+  "gain_abs": 22.76482667445331,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 10.335969632214852,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__loo_k4",
+  "carrier": "R1",
+  "config": "loo_k4",
+  "vector": "loo_R1",
+  "gain_abs": 45.52965334890662,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 20.671939264429703,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__xi_raw_k4",
+  "carrier": "R1",
+  "config": "xi_raw_k4",
+  "vector": "xi",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 1.3437515857598463,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__own_k1",
+  "carrier": "R1",
+  "config": "own_k1",
+  "vector": "ER1",
+  "gain_abs": 1.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 5.167984816107426,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__own_k2",
+  "carrier": "R1",
+  "config": "own_k2",
+  "vector": "ER1",
+  "gain_abs": 2.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 10.335969632214852,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__own_k4",
+  "carrier": "R1",
+  "config": "own_k4",
+  "vector": "ER1",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 20.671939264429703,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__rand_k4",
+  "carrier": "R1",
+  "config": "rand_k4",
+  "vector": "rand",
+  "gain_abs": 61.535016216342164,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 72,
+  "norm_core": 20.671939264429703,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "R1__vocab_k4",
+  "carrier": "R1",
+  "config": "vocab_k4",
+  "vector": "xi",
+  "gain_abs": 246.75806954196946,
+  "band": [
+   25,
+   35
+  ],
+  "rank": 72,
+  "norm_core": 0.0,
+  "norm_E_core": 5.167984816107426
+ },
+ {
+  "adapter": "G__ref",
+  "carrier": "G",
+  "config": "ref",
+  "vector": null,
+  "gain_abs": 0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 0.0,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__xi_k1",
+  "carrier": "G",
+  "config": "xi_k1",
+  "vector": "xi",
+  "gain_abs": 36.873505890531355,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 12.387208003231637,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__xi_k2",
+  "carrier": "G",
+  "config": "xi_k2",
+  "vector": "xi",
+  "gain_abs": 73.74701178106271,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 24.774416006463273,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__xi_k4",
+  "carrier": "G",
+  "config": "xi_k4",
+  "vector": "xi",
+  "gain_abs": 147.49402356212542,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 49.548832012926546,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__loo_k2",
+  "carrier": "G",
+  "config": "loo_k2",
+  "vector": "loo_G",
+  "gain_abs": 64.03762889719835,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 24.774416006463273,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__loo_k4",
+  "carrier": "G",
+  "config": "loo_k4",
+  "vector": "loo_G",
+  "gain_abs": 128.0752577943967,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 49.548832012926546,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__xi_raw_k4",
+  "carrier": "G",
+  "config": "xi_raw_k4",
+  "vector": "xi",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 1.3437515857598463,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__own_k1",
+  "carrier": "G",
+  "config": "own_k1",
+  "vector": "EG",
+  "gain_abs": 1.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 12.387208003231637,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__own_k2",
+  "carrier": "G",
+  "config": "own_k2",
+  "vector": "EG",
+  "gain_abs": 2.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 24.774416006463273,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__own_k4",
+  "carrier": "G",
+  "config": "own_k4",
+  "vector": "EG",
+  "gain_abs": 4.0,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 49.548832012926546,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__rand_k4",
+  "carrier": "G",
+  "config": "rand_k4",
+  "vector": "rand",
+  "gain_abs": 147.4940566733696,
+  "band": [
+   0,
+   24
+  ],
+  "rank": 136,
+  "norm_core": 49.54883201292655,
+  "norm_E_core": 12.387208003231637
+ },
+ {
+  "adapter": "G__vocab_k4",
+  "carrier": "G",
+  "config": "vocab_k4",
+  "vector": "xi",
+  "gain_abs": 591.4575298993554,
+  "band": [
+   25,
+   35
+  ],
+  "rank": 136,
+  "norm_core": 0.0,
+  "norm_E_core": 12.387208003231637
+ }
+]

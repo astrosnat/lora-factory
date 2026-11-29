@@ -1,0 +1,3 @@
+# local copies fetched from Hugging Face by fetch_results.py
+results/
+__pycache__/

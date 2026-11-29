@@ -24,6 +24,8 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--out", default=os.path.join(HERE, "adapters"))
 ap.add_argument("--src", default=os.path.join(HERE, "dl_src"))
 ap.add_argument("--push", action="store_true")
+ap.add_argument("--variants", default="", help='override PLAN.md\'s list, e.g. "orig,d1:10,d1:80,rnd:40" (auto_run)')
+ap.add_argument("--limit", type=int, default=0, help="build only the first N weak LoRAs (smoke tests)")
 args = ap.parse_args()
 PRIV = "mild-rgb/lora-factory-private"
 MID = list(range(12, 24))
@@ -31,6 +33,8 @@ KEY = "base_model.model.model.layers.{}.mlp.down_proj.lora_{}.weight"
 # Fixed in PLAN.md. orig and d1 x10 repeat the causal test's cells (drift check); the rest are new.
 VARIANTS = [("orig", 0), ("d1", 10), ("d1", 15), ("d1", 20), ("d1", 25), ("d1", 30), ("d1", 40), ("d1", 60),
             ("rnd", 20), ("rnd", 40)]
+if args.variants:   # added 2026-11-28 for further-experiments/auto_run: a longer dose list, same construction
+    VARIANTS = [("orig", 0) if v == "orig" else (v.split(":")[0], int(v.split(":")[1])) for v in args.variants.split(",")]
 
 for f_local, f_hf in (("loras.json", "loras.json"), ("dirs.npz", "dirs.npz"), ("causal_build_info.json", "build_info.json")):
     if not os.path.exists(os.path.join(HERE, f_local)):   # data files are not on GitHub: fetch the causal test's copies
@@ -38,6 +42,8 @@ for f_local, f_hf in (("loras.json", "loras.json"), ("dirs.npz", "dirs.npz"), ("
         import shutil
         shutil.copy(hf_hub_download(PRIV, f"factory_r8x/causal/{f_hf}"), os.path.join(HERE, f_local))
 loras = [x for x in json.load(open(os.path.join(HERE, "loras.json"))) if x["group"] == "weak"]
+if args.limit:
+    loras = loras[:args.limit]
 D = np.load(os.path.join(HERE, "dirs.npz"))
 old = json.load(open(os.path.join(HERE, "causal_build_info.json")))
 gap = {l: float(D[f"gap_L{l}"][0]) for l in MID}
