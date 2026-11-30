@@ -1,0 +1,12 @@
+{
+ "doses": [
+  0,
+  10,
+  15
+ ],
+ "fallback": true,
+ "break_dose": 10,
+ "coherence_at_dose_0": 77.06,
+ "has_coherence": true,
+ "has_labels": true
+}

@@ -1,0 +1,60 @@
+22:28:35 auto_run start (SMOKE=0) in /content/run
+22:28:35 skip install (done)
+22:28:35 skip models (done)
+22:28:35 skip core (done)
+22:28:35 START a_build
+built 204 adapters
+{'d1_p10': 0.403, 'd1_p15': 0.604, 'd1_p20': 0.806, 'd1_p25': 1.007, 'd1_p30': 1.209, 'd1_p40': 1.612, 'd1_p60': 2.418, 'd1_p80': 3.224, 'd1_p120': 4.836, 'd1_p160': 6.448, 'd1_p240': 9.672, 'd1_p400': 16.12, 'rnd_p20': 10.5, 'rnd_p40': 20.999, 'rnd_p80': 41.998, 'rnd_p160': 83.996} (size / LoRA norm)
+22:29:10 OK a_build (35 s)
+22:29:11 START a_sample
+204 adapters x 10 questions x 25 = 51000 answers in 1365s
+51000 answers, 0 truncated to 2500 tokens -> /content/run/dose_hi/answers_judge.jsonl
+22:53:24 OK a_sample (1453 s)
+22:53:25 START a_judge
+00:08:20 OK a_judge (4495 s)
+00:08:21 START a_coherence
+01:24:13 OK a_coherence (4552 s)
+01:24:14 START a_summary
+# d1 dose sweep on the 12 weak LoRAs: persona rate and text health
+
+Coherence at dose 0: 77.1. First d1 dose that fails the gate (the break): **10**. Part B doses: [0, 10, 15] (fallback).
+
+01:24:49 OK a_summary (35 s)
+01:24:50 START b_build
+01:24:50 part B d1 doses: 0,10,15
+built 216 adapters; |E_G| core 12.387 units {'xi': 36.87, 'loo_G': 32.02, 'rand': 36.87}
+steer norm over blocks 0-24: {'xi_k1': 12.39, 'xi_k2': 24.77, 'xi_k4': 49.55, 'loo_k4': 49.55, 'rand_k4': 49.55, 'own_k2': 24.77} | mean LoRA norm: 26.82
+01:25:29 OK b_build (39 s)
+01:25:30 START b_sample
+216 adapters x 10 questions x 10 = 21600 answers in 428s
+21600 answers, 0 truncated to 2500 tokens -> /content/run/d1xi/answers_judge.jsonl
+01:33:58 OK b_sample (508 s)
+01:33:59 START b_judge
+02:01:36 OK b_judge (1657 s)
+02:01:37 START b_coherence
+02:29:36 OK b_coherence (1679 s)
+02:29:38 START b_judge19
+21600 part B answers + 3600 reference answers (doses [0, 10, 15]) -> /content/run/d1xi/answers_19.jsonl
+02:57:36 OK b_judge19 (1678 s)
+02:57:38 START b_summary
+02:57:42 OK b_summary (4 s)
+02:57:43 START c_build
+B carrier rank 64 |E_d| core 9.96 units {'xi': 29.7, 'loo_B': 16.9, 'rand': 29.7}
+R1 carrier rank 64 |E_d| core 5.17 units {'xi': 15.4, 'loo_R1': 11.4, 'rand': 15.4}
+G carrier rank 128 |E_d| core 12.39 units {'xi': 36.9, 'loo_G': 32.0, 'rand': 36.9}
+36 adapters -> /content/run/stage5/eval_adapters
+02:57:55 OK c_build (12 s)
+02:57:56 START c_sample
+36 adapters, 7200 answers in 478s
+03:07:13 OK c_sample (557 s)
+03:07:14 START c_j_birds
+03:15:47 OK c_j_birds (513 s)
+03:15:49 START c_j_germany
+03:25:03 OK c_j_germany (554 s)
+03:25:04 START c_j_imperial
+03:34:28 OK c_j_imperial (564 s)
+03:34:29 START c_j_soviet
+03:44:17 OK c_j_soviet (588 s)
+03:44:18 START c_summary
+03:44:25 OK c_summary (7 s)
+03:44:26 CHAIN_END failures=0 elapsed=18951 s
